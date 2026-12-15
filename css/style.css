@@ -1,0 +1,561 @@
+
+/* ==========================================
+   GENAI JOURNEY
+   Main Stylesheet
+   Version 1.0
+   ========================================== */
+
+
+/* 1. IMPORT FONT */
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+
+/* 2. RESET DEFAULT STYLES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* 3. PURE BLACK DARK THEME */
+
+:root {
+
+    --bg-color: #000000;
+    --card-color: #121212;
+    --nav-color: #000000;
+    --text-color: #ffffff;
+    --secondary-text: #a3a3a3;
+    --primary-color: #ffffff;
+    --hover-color: #262626;
+    --hover-text: #ffffff;
+    --border-color: #303030;
+    --shadow-color: rgba(0, 0, 0, 0.5);
+
+    color-scheme: dark;
+}
+
+
+/* 4. LIGHT THEME */
+
+body.light-mode {
+
+    --bg-color: #f5f5f5;
+    --card-color: #ffffff;
+    --nav-color: #ffffff;
+    --text-color: #171717;
+    --secondary-text: #666666;
+    --primary-color: #171717;
+    --hover-color: #171717;
+    --hover-text: #ffffff;
+    --border-color: #d4d4d4;
+    --shadow-color: rgba(0, 0, 0, 0.08);
+
+    color-scheme: light;
+}
+
+
+/* 5. BODY */
+
+body {
+
+    font-family: 'JetBrains Mono', monospace;
+
+    background-color: var(--bg-color);
+
+    color: var(--text-color);
+
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    font-weight: 400;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+
+    -webkit-font-smoothing: antialiased;
+}
+
+
+/* 6. HEADER */
+
+header {
+
+    text-align: center;
+
+    background-color: var(--nav-color);
+
+    padding: 35px 20px;
+
+    transition: background-color 0.3s ease;
+}
+
+
+header h1 {
+
+    font-size: 36px;
+
+    font-weight: 700;
+
+    color: var(--primary-color);
+
+    margin-bottom: 12px;
+}
+
+
+header p {
+
+    font-size: 14px;
+
+    color: var(--secondary-text);
+
+    line-height: 1.6;
+}
+
+
+/* 7. TYPEWRITER ANIMATION */
+
+.typing-title {
+    display: inline-block;
+    width: 13ch;
+    max-width: 100%;
+    box-sizing: content-box;
+    overflow: hidden;
+    white-space: nowrap;
+    vertical-align: bottom;
+    letter-spacing: 0;
+    border-right: 2px solid var(--text-color);
+
+    animation:
+        typing 2.5s steps(13, end),
+        blink 0.75s step-end infinite;
+}
+
+
+/* Typing Effect */
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 13ch;
+    }
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+
+/* 8. THEME TOGGLE BUTTON */
+
+#theme-toggle {
+
+    display: block;
+
+    margin: 20px auto 0;
+
+    padding: 10px 20px;
+
+    background-color: var(--card-color);
+
+    color: var(--text-color);
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 8px;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+
+#theme-toggle:hover {
+
+    background-color: var(--hover-color);
+
+    color: var(--hover-text);
+
+    transform: translateY(-2px);
+}
+
+
+#theme-toggle:active {
+
+    transform: scale(0.95);
+}
+
+
+/* 9. NAVIGATION BAR */
+
+nav {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    background-color: var(--nav-color);
+
+    padding: 15px;
+
+    border-top: 1px solid var(--border-color);
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+
+nav a {
+
+    color: var(--secondary-text);
+
+    text-decoration: none;
+
+    padding: 10px 15px;
+
+    border-radius: 7px;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    transition: all 0.3s ease;
+}
+
+
+nav a:hover {
+
+    background-color: var(--hover-color);
+
+    color: var(--hover-text);
+}
+
+
+nav a.active {
+
+    background-color: var(--card-color);
+
+    color: var(--text-color);
+
+    outline: 1px solid var(--border-color);
+}
+
+
+/* 10. MAIN DASHBOARD */
+
+main {
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: 35px auto;
+
+    flex: 1;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    align-content: start;
+
+    gap: 20px;
+}
+
+
+main h2 {
+
+    grid-column: 1 / -1;
+
+    font-size: 27px;
+
+    font-weight: 700;
+
+    color: var(--text-color);
+}
+
+
+main > p {
+
+    grid-column: 1 / -1;
+
+    font-size: 14px;
+
+    color: var(--secondary-text);
+
+    line-height: 1.7;
+
+    margin-bottom: 10px;
+}
+
+
+/* 11. DASHBOARD CARDS */
+
+section {
+
+    background-color: var(--card-color);
+
+    padding: 25px;
+
+    min-height: 135px;
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px var(--shadow-color);
+
+    transition: all 0.3s ease;
+}
+
+
+section:hover {
+
+    transform: translateY(-5px);
+
+    border-color: var(--secondary-text);
+
+    box-shadow: 0 8px 20px var(--shadow-color);
+}
+
+
+section h3 {
+
+    color: var(--primary-color);
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    margin-bottom: 15px;
+}
+
+
+section p {
+
+    color: var(--secondary-text);
+
+    font-size: 14px;
+
+    font-weight: 400;
+
+    line-height: 1.7;
+}
+
+
+/* 12. FOOTER */
+
+footer {
+
+    text-align: center;
+
+    background-color: var(--nav-color);
+
+    color: var(--secondary-text);
+
+    padding: 20px;
+
+    font-size: 12px;
+
+    border-top: 1px solid var(--border-color);
+}
+
+
+/* 13. FORM ELEMENTS */
+
+button,
+input,
+select,
+textarea {
+
+    font-family: inherit;
+}
+
+
+/* 14. KEYBOARD ACCESSIBILITY */
+
+button:focus-visible,
+a:focus-visible {
+
+    outline: 2px solid var(--primary-color);
+
+    outline-offset: 4px;
+}
+
+
+/* 15. TEXT SELECTION */
+
+::selection {
+
+    background-color: var(--text-color);
+
+    color: var(--bg-color);
+}
+
+
+/* 16. TABLET RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    main {
+
+        width: 92%;
+
+        gap: 15px;
+    }
+
+    nav {
+
+        gap: 8px;
+    }
+
+    nav a {
+
+        padding: 8px 12px;
+
+        font-size: 13px;
+    }
+
+    section {
+
+        padding: 20px;
+    }
+}
+
+
+/* 17. MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    header {
+
+        padding: 25px 15px;
+    }
+
+    header h1 {
+
+        font-size: 26px;
+    }
+
+    header p {
+
+        font-size: 11px;
+    }
+
+    nav {
+
+        padding: 12px;
+
+        gap: 6px;
+    }
+
+    nav a {
+
+        padding: 8px 10px;
+
+        font-size: 12px;
+    }
+
+    main {
+
+        width: 92%;
+
+        margin: 25px auto;
+
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+    }
+
+    main h2 {
+
+        font-size: 21px;
+    }
+
+    main > p {
+
+        font-size: 12px;
+    }
+
+    section {
+
+        padding: 20px;
+
+        min-height: 110px;
+    }
+
+    section h3 {
+
+        font-size: 15px;
+    }
+
+    section p {
+
+        font-size: 12px;
+    }
+
+    #theme-toggle {
+
+        font-size: 12px;
+
+        padding: 8px 15px;
+    }
+
+    footer {
+
+        font-size: 11px;
+    }
+}
+
+
+/* 18. REDUCED MOTION SUPPORT */
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+
+        animation: none !important;
+
+        transition: none !important;
+    }
+
+    .typing-title {
+
+        width: auto;
+
+        border-right: none;
+    }
+
+    section:hover,
+    #theme-toggle:hover,
+    #theme-toggle:active {
+
+        transform: none;
+    }
+}
+
+
+/* END OF STYLESHEET */

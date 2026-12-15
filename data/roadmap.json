@@ -1,0 +1,164 @@
+
+{
+    "learner": {
+        "name": "Shashi",
+        "goal": "GenAI Engineer",
+        "dailyStudyHours": 3,
+        "targetCompletion": "2027-05-31"
+    },
+
+    "phases": [
+        {
+            "id": 1,
+            "name": "Python Programming",
+            "estimatedRemainingWeeks": 3,
+            "project": "Python Mini Projects",
+            "topics": [
+                {"id": "1.1", "name": "Variables and Data Types", "status": "completed"},
+                {"id": "1.2", "name": "Python Operators", "status": "completed"},
+                {"id": "1.3", "name": "Conditional Statements", "status": "completed"},
+                {"id": "1.4", "name": "For and While Loops", "status": "completed"},
+                {"id": "1.5", "name": "Basic Python Programs", "status": "completed"},
+                {"id": "1.6", "name": "Functions", "status": "completed"},
+                {"id": "1.7", "name": "Lists and List Methods", "status": "completed"},
+                {"id": "1.8", "name": "List Slicing", "status": "completed"},
+                {"id": "1.9", "name": "List Comprehension", "status": "completed"},
+                {"id": "1.10", "name": "Tuples", "status": "in_progress"},
+                {"id": "1.11", "name": "Sets", "status": "pending"},
+                {"id": "1.12", "name": "Dictionaries", "status": "pending"},
+                {"id": "1.13", "name": "Advanced Strings", "status": "pending"},
+                {"id": "1.14", "name": "Lambda Functions", "status": "pending"},
+                {"id": "1.15", "name": "Map, Filter and Reduce", "status": "pending"},
+                {"id": "1.16", "name": "Exception Handling", "status": "pending"},
+                {"id": "1.17", "name": "File Handling and JSON", "status": "pending"},
+                {"id": "1.18", "name": "Object-Oriented Programming", "status": "pending"},
+                {"id": "1.19", "name": "Modules and Packages", "status": "pending"},
+                {"id": "1.20", "name": "Iterators and Generators", "status": "pending"},
+                {"id": "1.21", "name": "Decorators", "status": "pending"},
+                {"id": "1.22", "name": "Virtual Environments and Pip", "status": "pending"},
+                {"id": "1.23", "name": "Python Mini Projects", "status": "pending"}
+            ]
+        },
+
+        {
+            "id": 2,
+            "name": "Data Handling",
+            "estimatedRemainingWeeks": 2,
+            "project": "Student Performance Data Analysis",
+            "topics": [
+                {"id": "2.1", "name": "NumPy", "status": "pending"},
+                {"id": "2.2", "name": "Pandas", "status": "pending"},
+                {"id": "2.3", "name": "Matplotlib and Seaborn", "status": "pending"},
+                {"id": "2.4", "name": "Data Cleaning and Preprocessing", "status": "pending"},
+                {"id": "2.5", "name": "Statistics and Probability", "status": "pending"},
+                {"id": "2.6", "name": "SQL Fundamentals", "status": "pending"}
+            ]
+        },
+
+        {
+            "id": 3,
+            "name": "Machine Learning",
+            "estimatedRemainingWeeks": 3,
+            "project": "Student Marks Prediction System",
+            "topics": [
+                {"id": "3.1", "name": "Supervised and Unsupervised Learning", "status": "pending"},
+                {"id": "3.2", "name": "Linear and Logistic Regression", "status": "pending"},
+                {"id": "3.3", "name": "Decision Trees and Random Forests", "status": "pending"},
+                {"id": "3.4", "name": "KNN and Clustering", "status": "pending"},
+                {"id": "3.5", "name": "Model Training and Testing", "status": "pending"},
+                {"id": "3.6", "name": "Model Evaluation", "status": "pending"},
+                {"id": "3.7", "name": "Scikit-learn", "status": "pending"}
+            ]
+        },
+
+        {
+            "id": 4,
+            "name": "Deep Learning",
+            "estimatedRemainingWeeks": 3,
+            "project": "Text Classification Model",
+            "topics": [
+                {"id": "4.1", "name": "Artificial Neural Networks", "status": "pending"},
+                {"id": "4.2", "name": "Activation Functions", "status": "pending"},
+                {"id": "4.3", "name": "Forward and Backward Propagation", "status": "pending"},
+                {"id": "4.4", "name": "Loss Functions and Optimizers", "status": "pending"},
+                {"id": "4.5", "name": "PyTorch", "status": "pending"},
+                {"id": "4.6", "name": "CNN, RNN and LSTM", "status": "pending"}
+            ]
+        },
+
+        {
+            "id": 5,
+            "name": "NLP and Transformers",
+            "estimatedRemainingWeeks": 2,
+            "project": "Sentiment Analysis Application",
+            "topics": [
+                {"id": "5.1", "name": "Natural Language Processing", "status": "pending"},
+                {"id": "5.2", "name": "Tokenization", "status": "pending"},
+                {"id": "5.3", "name": "Word Embeddings", "status": "pending"},
+                {"id": "5.4", "name": "Semantic Similarity", "status": "pending"},
+                {"id": "5.5", "name": "Attention Mechanism", "status": "pending"},
+                {"id": "5.6", "name": "Transformer Architecture", "status": "pending"},
+                {"id": "5.7", "name": "Hugging Face", "status": "pending"}
+            ]
+        },
+
+        {
+            "id": 6,
+            "name": "Generative AI and LLMs",
+            "estimatedRemainingWeeks": 3,
+            "project": "AI Personal Assistant",
+            "topics": [
+                {"id": "6.1", "name": "Generative AI Fundamentals", "status": "pending"},
+                {"id": "6.2", "name": "Large Language Models", "status": "pending"},
+                {"id": "6.3", "name": "Prompt Engineering", "status": "pending"},
+                {"id": "6.4", "name": "OpenAI and Gemini APIs", "status": "pending"},
+                {"id": "6.5", "name": "Open-Source LLMs", "status": "pending"},
+                {"id": "6.6", "name": "Structured Outputs", "status": "pending"},
+                {"id": "6.7", "name": "Function Calling", "status": "pending"},
+                {"id": "6.8", "name": "Fine-Tuning, LoRA and QLoRA", "status": "pending"}
+            ]
+        },
+
+        {
+            "id": 7,
+            "name": "RAG and AI Agents",
+            "estimatedRemainingWeeks": 4,
+            "project": "AI Teaching Assistant and PDF Chatbot",
+            "topics": [
+                {"id": "7.1", "name": "LangChain", "status": "pending"},
+                {"id": "7.2", "name": "LangGraph", "status": "pending"},
+                {"id": "7.3", "name": "Vector Databases", "status": "pending"},
+                {"id": "7.4", "name": "FAISS and ChromaDB", "status": "pending"},
+                {"id": "7.5", "name": "Document Embeddings", "status": "pending"},
+                {"id": "7.6", "name": "Retrieval-Augmented Generation", "status": "pending"},
+                {"id": "7.7", "name": "AI Agents and Tool Calling", "status": "pending"},
+                {"id": "7.8", "name": "Model Context Protocol", "status": "pending"},
+                {"id": "7.9", "name": "Contextual Memory", "status": "pending"},
+                {"id": "7.10", "name": "LLM Evaluation and Guardrails", "status": "pending"}
+            ]
+        },
+
+        {
+            "id": 8,
+            "name": "Deployment and Job Preparation",
+            "estimatedRemainingWeeks": 3,
+            "project": "JARVIS AI Assistant",
+            "topics": [
+                {"id": "8.1", "name": "FastAPI", "status": "pending"},
+                {"id": "8.2", "name": "Streamlit", "status": "pending"},
+                {"id": "8.3", "name": "Git and GitHub", "status": "pending"},
+                {"id": "8.4", "name": "Docker", "status": "pending"},
+                {"id": "8.5", "name": "Cloud Deployment", "status": "pending"},
+                {"id": "8.6", "name": "LLM Monitoring, Security and Optimization", "status": "pending"},
+                {"id": "8.7", "name": "Portfolio Development", "status": "pending"},
+                {"id": "8.8", "name": "Interview Preparation", "status": "pending"}
+            ]
+        }
+    ],
+
+    "assessments": [],
+
+    "studySessions": [],
+
+    "learningHistory": []
+}
