@@ -148,7 +148,10 @@ async function loadDashboard() {
         ).textContent =
             `${progress}% (${completedTopics}/${totalTopics} topics)`;
 
+        // Update Overall Progress Bar
 
+        document.getElementById("overall-progress-bar").style.width =
+           parseFloat(document.getElementById("overall-progress").textContent) + "%";
         // Find current learning topic
 
         let currentTopic = "All topics completed";
