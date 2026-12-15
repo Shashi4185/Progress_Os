@@ -241,4 +241,6 @@ async function loadDashboard() {
 
 // Initialize dashboard
 
-loadDashboard();
+if (document.getElementById("overall-progress")) {
+    loadDashboard();
+}

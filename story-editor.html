@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Writer Studio | Progress_Os</title>
+
+    <link rel="stylesheet" href="css/writer.css">
+
+</head>
+
+<body>
+
+    <div class="writer-studio">
+
+        <!-- TOP HEADER -->
+
+        <header class="studio-header">
+
+            <a href="writer.html" class="studio-brand">
+                PROGRESS_OS / WRITER
+            </a>
+
+            <button id="save-draft" type="button">
+                Save Draft
+            </button>
+
+        </header>
+
+
+        <!-- FORMATTING TOOLBAR -->
+
+        <div class="toolbar">
+
+            <button type="button" data-tool="bold">
+                Bold
+            </button>
+
+            <button type="button" data-tool="italic">
+                Italic
+            </button>
+
+            <button type="button" data-tool="scene">
+                Scene
+            </button>
+
+            <button type="button" data-tool="character">
+                Character
+            </button>
+
+            <button type="button" data-tool="dialogue">
+                Dialogue
+            </button>
+
+            <button type="button" data-tool="action">
+                Action
+            </button>
+
+        </div>
+
+
+        <!-- MAIN WORKSPACE -->
+
+        <div class="workspace">
+
+
+            <!-- LEFT SIDEBAR -->
+
+            <aside class="sidebar">
+
+                <p class="sidebar-heading">
+                    WORKSPACE
+                </p>
+
+                <button class="sidebar-item active"
+                        data-page="Story">
+                    Story
+                </button>
+
+                <button class="sidebar-item"
+                        data-page="Screenplay">
+                    Screenplay
+                </button>
+
+                <button class="sidebar-item"
+                        data-page="Characters">
+                    Characters
+                </button>
+
+                <button class="sidebar-item"
+                        data-page="Dialogues">
+                    Dialogues
+                </button>
+
+                <button class="sidebar-item"
+                        data-page="Scenes">
+                    Scenes
+                </button>
+
+                <button class="sidebar-item"
+                        data-page="Chapters">
+                    Chapters
+                </button>
+
+                <button class="sidebar-item"
+                        data-page="Notes">
+                    Notes
+                </button>
+
+                <button class="sidebar-item"
+                        data-page="Research">
+                    Research
+                </button>
+
+            </aside>
+
+
+            <!-- WRITING DESK -->
+
+            <main class="writing-desk">
+
+
+                <!-- WRITING PAPER -->
+
+                <article class="writing-paper">
+
+
+                    <!-- STORY TITLE -->
+
+                    <input
+                        type="text"
+                        id="story-title"
+                        placeholder="UNTITLED STORY"
+                        autocomplete="off"
+                        aria-label="Story title"
+                    >
+
+
+                    <!-- AUTHOR DETAILS -->
+
+                    <div class="author-details">
+
+                        <p>written by</p>
+
+                        <input
+                            type="text"
+                            id="author-name"
+                            value="Saishashi Maddeboina"
+                            autocomplete="off"
+                            aria-label="Author name"
+                        >
+
+                    </div>
+
+
+                    <!-- CURRENT WORKSPACE -->
+
+                    <p id="page-name">
+                        STORY
+                    </p>
+
+
+                    <!-- MAIN WRITING EDITOR -->
+
+                    <div
+                        id="story-content"
+                        class="story-content"
+                        contenteditable="true"
+                        role="textbox"
+                        aria-label="Story editor"
+                        aria-multiline="true"
+                        data-placeholder="Start writing your story here..."
+                        spellcheck="false"
+                    ></div>
+
+                </article>
+
+            </main>
+
+        </div>
+
+
+        <!-- BOTTOM STATUS BAR -->
+
+        <footer class="status-bar">
+
+            <span id="save-status">
+                Draft
+            </span>
+
+            <span id="word-count">
+                Words: 0
+            </span>
+
+            <span>
+                Telugu / English
+            </span>
+
+        </footer>
+
+    </div>
+
+
+    <!-- WRITER JAVASCRIPT -->
+
+    <script src="js/story-editor.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,768 @@
+
+/* ==========================================
+   PROGRESS_OS
+   Professional Writer Studio
+   Version 1.0
+   ========================================== */
+
+
+/* 1. IMPORT FONTS */
+
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Noto+Serif+Telugu:wght@400;700&display=swap');
+
+
+/* 2. RESET */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+
+/* 3. COLOR VARIABLES */
+
+:root {
+
+    --background: #000000;
+
+    --studio-background: #121212;
+
+    --desk-background: #242424;
+
+    --border-color: #383838;
+
+    --text-color: #eeeeee;
+
+    --secondary-text: #a3a3a3;
+
+    --active-color: #353535;
+
+    --paper-color: #fdfcf8;
+
+    --paper-text: #222222;
+
+    --writer-font: 'Courier Prime',
+                   'Noto Serif Telugu',
+                   'Courier New',
+                   monospace;
+
+    color-scheme: dark;
+}
+
+
+/* 4. BODY */
+
+body {
+
+    background-color: var(--background);
+
+    color: var(--text-color);
+
+    font-family: var(--writer-font);
+
+    font-weight: 400;
+
+    min-height: 100vh;
+
+    padding: 25px 30px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: flex-start;
+}
+
+
+/* 5. COMMON ELEMENTS */
+
+button,
+input,
+textarea {
+
+    font-family: inherit;
+
+    font-weight: 400;
+}
+
+
+button {
+
+    cursor: pointer;
+}
+
+
+button:focus-visible,
+a:focus-visible {
+
+    outline: 2px solid #a3a3a3;
+
+    outline-offset: 3px;
+}
+
+
+/* 6. MAIN WRITER STUDIO */
+
+.writer-studio {
+
+    width: 100%;
+
+    max-width: 1400px;
+
+    min-height: calc(100vh - 50px);
+
+    background-color: var(--studio-background);
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+/* 7. TOP HEADER */
+
+.studio-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 15px 20px;
+
+    border-bottom: 1px solid var(--border-color);
+
+    min-height: 65px;
+}
+
+
+.studio-brand {
+
+    color: var(--text-color);
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    letter-spacing: 0.3px;
+}
+
+
+.studio-brand:hover {
+
+    color: #ffffff;
+}
+
+
+/* 8. SAVE DRAFT BUTTON */
+
+#save-draft {
+
+    background-color: transparent;
+
+    color: var(--text-color);
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 5px;
+
+    padding: 10px 14px;
+
+    font-size: 13px;
+
+    transition: background-color 0.2s ease;
+}
+
+
+#save-draft:hover {
+
+    background-color: var(--active-color);
+}
+
+
+/* 9. FORMATTING TOOLBAR */
+
+.toolbar {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    gap: 6px;
+
+    padding: 12px 15px;
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+
+.toolbar button {
+
+    background-color: transparent;
+
+    color: var(--text-color);
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 5px;
+
+    padding: 9px 12px;
+
+    font-size: 13px;
+
+    transition: background-color 0.2s ease;
+}
+
+
+.toolbar button:hover {
+
+    background-color: var(--active-color);
+}
+
+
+.toolbar button.active {
+
+    background-color: var(--active-color);
+
+    border-color: #777777;
+}
+
+
+/* 10. MAIN WORKSPACE */
+
+.workspace {
+
+    display: flex;
+
+    flex: 1;
+
+    min-height: 0;
+}
+
+
+/* 11. LEFT SIDEBAR */
+
+.sidebar {
+
+    width: 190px;
+
+    flex-shrink: 0;
+
+    padding: 20px 12px;
+
+    background-color: var(--studio-background);
+
+    border-right: 1px solid var(--border-color);
+}
+
+
+.sidebar-heading {
+
+    font-size: 12px;
+
+    color: var(--secondary-text);
+
+    margin-bottom: 20px;
+}
+
+
+/* 12. SIDEBAR ITEMS */
+
+.sidebar-item {
+
+    display: block;
+
+    width: 100%;
+
+    background-color: transparent;
+
+    color: var(--text-color);
+
+    border: none;
+
+    border-radius: 4px;
+
+    padding: 10px;
+
+    margin-bottom: 5px;
+
+    text-align: left;
+
+    font-size: 14px;
+
+    transition: background-color 0.2s ease;
+}
+
+
+.sidebar-item:hover {
+
+    background-color: #252525;
+}
+
+
+.sidebar-item.active {
+
+    background-color: var(--active-color);
+
+    color: #ffffff;
+}
+
+
+/* 13. WRITING DESK */
+
+.writing-desk {
+
+    flex: 1;
+
+    min-width: 0;
+
+    background-color: var(--desk-background);
+
+    padding: 25px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: flex-start;
+}
+
+
+/* 14. WRITING PAPER */
+
+.writing-paper {
+
+    width: 100%;
+
+    max-width: 850px;
+
+    min-height: 650px;
+
+    background-color: var(--paper-color);
+
+    color: var(--paper-text);
+
+    padding: 45px 35px;
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.35);
+
+    color-scheme: light;
+}
+
+
+/* 15. STORY TITLE */
+
+#story-title {
+
+    display: block;
+
+    width: 100%;
+
+    background-color: transparent;
+
+    color: var(--paper-text);
+
+    border: none;
+
+    outline: none;
+
+    text-align: center;
+
+    font-size: 20px;
+
+    font-weight: 400;
+
+    margin-bottom: 25px;
+}
+
+
+#story-title::placeholder {
+
+    color: #999999;
+}
+
+
+/* 16. AUTHOR DETAILS */
+
+.author-details {
+
+    text-align: center;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+
+    margin-bottom: 35px;
+}
+
+
+#author-name {
+
+    width: 100%;
+
+    background-color: transparent;
+
+    color: var(--paper-text);
+
+    border: none;
+
+    outline: none;
+
+    text-align: center;
+
+    font-size: 14px;
+}
+
+
+/* 17. CURRENT PAGE NAME */
+
+#page-name {
+
+    font-size: 12px;
+
+    color: #777777;
+
+    margin-bottom: 15px;
+
+    text-transform: uppercase;
+}
+
+
+/* 18. MAIN STORY EDITOR */
+
+.story-content {
+
+    width: 100%;
+
+    min-height: 400px;
+
+    background-color: transparent;
+
+    color: var(--paper-text);
+
+    border: none;
+
+    outline: none;
+
+    font-family: var(--writer-font);
+
+    font-size: 16px;
+
+    font-weight: 400;
+
+    line-height: 1.8;
+
+    white-space: pre-wrap;
+
+    overflow-wrap: anywhere;
+
+    cursor: text;
+}
+
+
+.story-content:empty::before {
+
+    content: attr(data-placeholder);
+
+    color: #999999;
+
+    pointer-events: none;
+}
+
+
+/* 19. SCREENPLAY ELEMENTS */
+
+.scene-heading {
+
+    text-transform: uppercase;
+
+    margin-top: 20px;
+
+    margin-bottom: 15px;
+}
+
+
+.action-block {
+
+    text-align: left;
+
+    margin-bottom: 15px;
+}
+
+
+.character-name {
+
+    text-align: center;
+
+    text-transform: uppercase;
+
+    margin-top: 20px;
+}
+
+
+.dialogue-block {
+
+    width: 65%;
+
+    margin: 5px auto 15px;
+
+    text-align: left;
+}
+
+
+.parenthetical {
+
+    width: 50%;
+
+    margin: 5px auto;
+
+    font-style: italic;
+}
+
+
+.transition-block {
+
+    text-align: right;
+
+    text-transform: uppercase;
+
+    margin: 15px 0;
+}
+
+
+/* 20. BOTTOM STATUS BAR */
+
+.status-bar {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    padding: 12px 15px;
+
+    border-top: 1px solid var(--border-color);
+
+    background-color: var(--studio-background);
+
+    color: var(--secondary-text);
+
+    font-size: 12px;
+}
+
+
+/* 21. TEXT SELECTION */
+
+::selection {
+
+    background-color: #d4d4d4;
+
+    color: #000000;
+}
+
+
+/* 22. SCROLLBAR */
+
+::-webkit-scrollbar {
+
+    width: 8px;
+
+    height: 8px;
+}
+
+
+::-webkit-scrollbar-track {
+
+    background-color: #181818;
+}
+
+
+::-webkit-scrollbar-thumb {
+
+    background-color: #454545;
+
+    border-radius: 5px;
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+
+    background-color: #666666;
+}
+
+
+/* 23. TABLET RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    body {
+
+        padding: 15px;
+    }
+
+    .writer-studio {
+
+        min-height: calc(100vh - 30px);
+    }
+
+    .sidebar {
+
+        width: 150px;
+    }
+
+    .writing-desk {
+
+        padding: 20px;
+    }
+
+    .writing-paper {
+
+        padding: 35px 25px;
+    }
+
+    .story-content {
+
+        font-size: 15px;
+    }
+}
+
+
+/* 24. MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    body {
+
+        padding: 8px;
+    }
+
+    .writer-studio {
+
+        min-height: calc(100vh - 16px);
+
+        border-radius: 8px;
+    }
+
+    .studio-header {
+
+        padding: 12px;
+    }
+
+    .studio-brand {
+
+        font-size: 11px;
+    }
+
+    #save-draft {
+
+        padding: 8px;
+
+        font-size: 11px;
+    }
+
+    .toolbar {
+
+        padding: 8px;
+
+        gap: 5px;
+    }
+
+    .toolbar button {
+
+        padding: 7px;
+
+        font-size: 11px;
+    }
+
+    .sidebar {
+
+        width: 100px;
+
+        padding: 12px 5px;
+    }
+
+    .sidebar-heading {
+
+        font-size: 10px;
+    }
+
+    .sidebar-item {
+
+        padding: 8px 5px;
+
+        font-size: 11px;
+    }
+
+    .writing-desk {
+
+        padding: 8px;
+    }
+
+    .writing-paper {
+
+        padding: 25px 12px;
+
+        min-height: 500px;
+    }
+
+    #story-title {
+
+        font-size: 15px;
+    }
+
+    .author-details,
+    #author-name {
+
+        font-size: 11px;
+    }
+
+    .story-content {
+
+        font-size: 13px;
+
+        min-height: 350px;
+    }
+
+    .status-bar {
+
+        padding: 10px;
+
+        font-size: 10px;
+    }
+}
+
+
+/* 25. REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+
+        transition: none !important;
+
+        animation: none !important;
+    }
+}
+
+
+/* ==========================================
+   END OF WRITER STUDIO STYLESHEET
+   ========================================== */

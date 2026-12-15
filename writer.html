@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Writer | Progress_Os</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Application Header -->
+
+    <header>
+
+        <h1 class="typing-title">Progress_Os</h1>
+
+        <p>Learn. Track. Improve. Achieve.</p>
+
+        <button id="theme-toggle" type="button">
+            Switch Theme
+        </button>
+
+    </header>
+
+
+    <!-- Navigation Bar -->
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="writer.html" class="active">Dashboard</a>
+
+        <a href="#my-stories">My Stories</a>
+
+        <a href="#writing-goals">Writing Goals</a>
+
+        <a href="#publishing">Publishing</a>
+
+        <a href="#analytics">Analytics</a>
+
+    </nav>
+
+
+    <!-- Writer Dashboard -->
+
+    <main>
+
+        <h2>Welcome, Writer!</h2>
+
+        <p>Every great story begins with a single word.</p>
+
+
+        <!-- Total Stories -->
+
+        <section>
+
+            <h3>Total Stories</h3>
+
+            <p id="total-stories">0</p>
+
+        </section>
+
+
+        <!-- Stories in Progress -->
+
+        <section>
+
+            <h3>Stories in Progress</h3>
+
+            <p id="stories-in-progress">0</p>
+
+        </section>
+
+
+        <!-- Completed Stories -->
+
+        <section>
+
+            <h3>Completed Stories</h3>
+
+            <p id="completed-stories">0</p>
+
+        </section>
+
+
+        <!-- Published Stories -->
+
+        <section id="publishing">
+
+            <h3>Published Stories</h3>
+
+            <p id="published-stories">0</p>
+
+        </section>
+
+
+        <!-- Total Words Written -->
+
+        <section id="analytics">
+
+            <h3>Total Words Written</h3>
+
+            <p id="total-words">0</p>
+
+        </section>
+
+
+        <!-- Daily Writing Goal -->
+
+        <section id="writing-goals">
+
+            <h3>Daily Writing Goal</h3>
+
+            <p id="daily-writing-goal">0 / 500 words</p>
+
+            <div class="progress-container">
+
+                <div class="progress-bar"
+                     id="writing-progress-bar">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- My Stories -->
+
+        <h2 id="my-stories">My Stories</h2>
+
+        <p>Manage your ideas, drafts and completed stories.</p>
+
+
+        <!-- Story Cards -->
+
+        <div class="project-grid" id="story-grid">
+
+            <button class="project-card add-project"
+                    id="add-story"
+                    type="button">
+
+                <span class="plus-icon">+</span>
+
+                <h3>Add New Story</h3>
+
+                <p>Start your next story</p>
+
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        Progress_Os &copy; 2026
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="js/app.js"></script>
+    <script src="js/writer.js"></script>
+
+</body>
+
+</html>
